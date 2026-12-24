@@ -309,7 +309,7 @@ window.CHEF_YOUNIS_DATA = {
       "category": "كليجة",
       "name": "كليجة سمسم",
       "size": "الكيلو",
-      "price": 16000,
+      "price": 10000,
       "image": "assets/images/dishes/kleicha_sesame.webp"
     },
     {
@@ -356,15 +356,15 @@ window.CHEF_YOUNIS_DATA = {
       "id": 36,
       "category": "الحلويات",
       "name": "خلية نحل",
-      "size": "صغير",
-      "price": 10000,
+      "size": "حجم صغير",
+      "price": 8000,
       "image": "assets/images/dishes/khaliyat_nahl_sm.webp"
     },
     {
       "id": 37,
       "category": "الحلويات",
       "name": "خلية نحل",
-      "size": "كبير",
+      "size": "حجم كبير",
       "price": 12000,
       "image": "assets/images/dishes/khaliyat_nahl_lg.webp"
     },
@@ -581,7 +581,7 @@ window.CHEF_YOUNIS_DATA = {
       "category": "معكرونة بالباشميل",
       "name": "معكرونة بالباشميل",
       "size": "حجم صغير",
-      "price": 10000,
+      "price": 7000,
       "image": "assets/images/dishes/bechamel_sm.webp"
     },
     {
