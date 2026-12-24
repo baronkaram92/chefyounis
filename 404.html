@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الصفحة غير موجودة | أكلات الشيف يونس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      direction: rtl;
+      font-family: 'Tajawal', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(160deg, #2a1409 0%, #3d1f0f 55%, #4b3424 100%);
+      color: #fee4c8;
+      text-align: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: rgba(255, 253, 249, 0.06);
+      border: 1.5px solid rgba(223, 190, 136, 0.4);
+      border-radius: 22px;
+      padding: 40px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(8px);
+    }
+    .code {
+      font-family: 'Cairo', system-ui, sans-serif;
+      font-size: 4.5rem;
+      font-weight: 900;
+      line-height: 1;
+      color: #dfbe88;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+    h1 {
+      font-family: 'Cairo', system-ui, sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #fee4c8;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #d9bfa3;
+      margin-bottom: 26px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-family: 'Cairo', system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    a:hover { transform: translateY(-2px); filter: brightness(1.05); }
+    .btn-primary {
+      background: linear-gradient(135deg, #edd6af 0%, #dfbe88 60%, #c9a160 100%);
+      color: #2a1409;
+    }
+    .btn-secondary {
+      border: 1px solid rgba(254, 228, 200, 0.35);
+      background: rgba(254, 228, 200, 0.08);
+      color: #fee4c8;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="code" aria-hidden="true">404</div>
+    <h1>عذراً، هذه الصفحة غير موجودة</h1>
+    <p>ربما تم نقل الرابط أو كتابته بشكل غير صحيح. يمكنك العودة إلى قائمة الطعام الرئيسية أو تصفّح حسابات التواصل الخاصة بنا.</p>
+    <div class="actions">
+      <a href="./" class="btn-primary" id="homeBtn">العودة إلى المنيو</a>
+      <a href="social.html" class="btn-secondary" id="socialBtn">صفحات التواصل</a>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var host = window.location.hostname;
+      var parts = window.location.pathname.split('/').filter(Boolean);
+      if (host.endsWith('.github.io') && parts.length > 0) {
+        var base = '/' + parts[0] + '/';
+        document.getElementById('homeBtn').href = base;
+        document.getElementById('socialBtn').href = base + 'social.html';
+      }
+    })();
+  </script>
+</body>
+</html>
